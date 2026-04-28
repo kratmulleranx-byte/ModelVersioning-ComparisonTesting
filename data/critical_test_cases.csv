@@ -1,0 +1,21 @@
+text,expected_label,priority
+I was charged twice this month,billing,high
+My app crashes on startup,technical,high
+Please cancel my subscription,cancellation,high
+What are your business hours?,general,medium
+Double charge on my credit card,billing,high
+App won't start at all,technical,high
+I want to close my account,cancellation,high
+How do I reset my password?,general,medium
+Refund request for duplicate charge,billing,high
+Error message when logging in,technical,high
+Stop billing me immediately,cancellation,high
+Do you offer student discounts?,general,low
+I do NOT want to cancel,general,critical
+Payment failed during checkout,billing,medium
+Software keeps freezing,technical,medium
+Unsubscribe from all emails,cancellation,medium
+Where is my order?,general,low
+Invoice shows wrong amount,billing,medium
+Page not loading properly,technical,medium
+Terminate my account now,cancellation,medium
